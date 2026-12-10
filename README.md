@@ -1,5 +1,5 @@
 # Hi, I'm Aditya 👋
-I'm a Computer Engineering graduate focused on learning and implementing manual testing, test automation, and delivering reliable software experiences through effective testing practices.
+I'm a Computer Engineering graduate focused on learning and implementing manual testing, API testing, automation testing and delivering reliable software experiences through effective testing practices.
 ## 🧪 Featured QA Projects
 
 ### 🛒 E-commerce Web Testing Project
@@ -9,7 +9,7 @@ A complete QA testing project covering manual testing of an e-commerce applicati
 **Tools & Technologies:**
 
 
-🔗 [View Repository](https://github.com/adityagnawali/web-api-testing.git)
+🔗 [View Repository]()
 
 
 
