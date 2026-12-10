@@ -9,7 +9,7 @@ A complete QA testing project covering manual testing of an e-commerce applicati
 **Tools & Technologies:**
 
 
-🔗 [View Repository]()
+🔗 [View Repository](https://github.com/adityagnawali/ecommerce-manual-testing.git)
 
 
 
